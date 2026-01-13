@@ -1,0 +1,8 @@
+{
+  "name": "jcb-3cx-firmware-demo",
+  "version": "0.1.0",
+  "target": "JCB 3CX",
+  "description": "Demo firmware package to investigate intermittent hydraulic pressure loss (illustrative)",
+  "author": "JCB Demo",
+  "license": "MIT"
+}
